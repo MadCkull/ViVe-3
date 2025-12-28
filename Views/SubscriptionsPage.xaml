@@ -1,0 +1,29 @@
+<Page
+    x:Class="ViVe_3.Views.SubscriptionsPage"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:local="using:ViVe_3.Views"
+    xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+    xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+    mc:Ignorable="d">
+
+    <Grid Padding="24">
+        <StackPanel>
+            <TextBlock Text="Feature Subscriptions" Style="{StaticResource TitleTextBlockStyle}" Margin="0,0,0,12" />
+            <Border BorderBrush="{ThemeResource SurfaceStrokeColorDefaultBrush}" BorderThickness="0,0,0,1" Margin="0,0,0,12" />
+            <TextBlock Text="Feature Subscriptions allow applications to register specifically to track the usage state of features. This is an advanced diagnostic tool." 
+                       Foreground="{ThemeResource TextFillColorSecondaryBrush}" 
+                       TextWrapping="Wrap"
+                       Margin="0,0,0,24" Style="{StaticResource BodyTextBlockStyle}"/>
+            
+            <Border Background="{ThemeResource SystemFillColorCautionBackgroundBrush}" 
+                    BorderBrush="{ThemeResource SystemFillColorCautionBrush}" 
+                    BorderThickness="1" CornerRadius="4" Padding="12" Margin="0,12,0,0">
+                <StackPanel>
+                    <TextBlock Text="Not Implemented" Style="{StaticResource BodyStrongTextBlockStyle}" Foreground="{ThemeResource SystemFillColorCautionBrush}" />
+                    <TextBlock Text="The Subscription Manager is currently under development (Phase 4)." Style="{StaticResource BodyTextBlockStyle}" />
+                </StackPanel>
+            </Border>
+        </StackPanel>
+    </Grid>
+</Page>

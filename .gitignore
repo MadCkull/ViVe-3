@@ -1,0 +1,43 @@
+# Visual Studio
+.vs/
+[Bb]in/
+[Oo]bj/
+[Aa]rm/
+[Aa]rm64/
+[Xx]64/
+[Xx]86/
+*.user
+*.userosscache
+*.sln.docstates
+*.suo
+
+# WinUI 3 / MSIX Specifc
+AppPackages/
+BundleArtifacts/
+_pkg/
+*.msix
+*.appx
+*.appxbundle
+*.msixbundle
+
+# .NET / NuGet
+project.lock.json
+project.assets.json
+.nuget/
+*.nuget.props
+*.nuget.targets
+
+# OS specific files
+.DS_Store
+Thumbs.db
+
+# Environments
+.env
+.env.local
+
+# ViVe 3 Specific
+ViVe Old/
+build.log
+build_debug.log
+build_error.log
+build_log_full.txt

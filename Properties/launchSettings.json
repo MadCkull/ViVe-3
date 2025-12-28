@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "ViVe 3 (Package)": {
+      "commandName": "MsixPackage"
+    },
+    "ViVe 3 (Unpackaged)": {
+      "commandName": "Project"
+    }
+  }
+}
